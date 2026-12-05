@@ -1,0 +1,8 @@
+customtkinter>=5.2.2
+Pillow>=10.0.0
+ollama>=0.4.0
+
+
+
+girişler= ismail -> 1903	
+          ahmet -> 2222 

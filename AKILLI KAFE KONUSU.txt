@@ -1,0 +1,123 @@
+# AKILLIKAFE – PROJE TANITIMI
+
+## 1. Proje Nedir?
+AkıllıKafe, Python ile geliştirilmiş yapay zekâ destekli kafe otomasyon sistemidir.
+
+**Temel amaçları:**
+- Sipariş ve ödeme yönetimi
+- Masa rezervasyonu
+- Stok ve ürün takibi
+- Satış ve gelir raporları
+- Yapay zekâ destekli asistan
+
+
+## 2. Kullanıcı Türleri
+
+**Müşteri**
+- Menü görüntüleme ve sipariş verme
+- Masa rezervasyonu
+- Sipariş geçmişi ve tekrar sipariş
+- Sadakat puanı takibi
+- Yapay zekâ ile sohbet
+
+**Personel**
+- Kasadan sipariş alma
+- Rezervasyon yönetimi
+- Ürün ve stok bilgilerini sorgulama
+- Yapay zekâ asistanını kullanma
+
+**Yönetici**
+- Personel işlemlerini gerçekleştirme
+- Ürün ve stok yönetimi
+- Tedarik işlemleri
+- Satış ve gelir raporları
+- Fatura ve kasa kapanışı
+- Yönetici onay işlemleri
+
+
+## 3. Sipariş ve Ödeme Sistemi
+- Ürünler kategorilere ayrılır.
+- Müşteri ürünleri sepete ekler.
+- Sistem indirimleri hesaplar.
+- Nakit, kredi kartı ve mobil ödeme seçenekleri sunulur.
+- İşlem sonunda sipariş fişi oluşturulur.
+
+
+## 4. Rezervasyon Sistemi
+- Toplam 20 masa bulunur.
+- Masalar 2, 4 ve 6 kişilik seçeneklerden oluşur.
+- Tarih, saat ve kişi sayısı kontrol edilir.
+- Uygun masalar için rezervasyon oluşturulur.
+- Müşteri rezervasyonunu görüntüleyebilir ve iptal edebilir.
+
+
+## 5. Yapay Zekâ Asistanı
+Sistemde Ollama üzerinden çalışan **Llama 3.1** modeli kullanılır.
+
+Yapay zekâ üç kullanıcı türüne göre çalışır:
+
+- **Müşteri:** Ürün önerisi, fiyat, indirim ve sipariş yardımı.
+- **Personel:** Stok, ürün ve rezervasyon bilgileri.
+- **Yönetici:** Satış analizi, talep tahmini, tedarik ve raporlama.
+
+
+## 6. Yapay Zekâ Teknolojileri
+
+| Teknoloji | Görevi |
+|---|---|
+| Ollama | Yapay zekâ modelini çalıştırır. |
+| Llama 3.1 | Mesajları anlar ve yanıt üretir. |
+| RAGManager | Kafe bilgilerini yapay zekâya aktarır. |
+| CafeAgent | İstekleri ilgili Python işlemlerine yönlendirir. |
+
+**Önemli:** Yapay zekâ yalnızca cevap üretmez; yetkisi dâhilinde uygulamadaki gerçek işlemleri de başlatabilir.
+
+
+## 7. Yönetim ve Workflow Sistemi
+Yönetici, kafenin genel durumunu tek merkezden takip edebilir.
+
+- Kritik stok kontrolü
+- Otomatik tedarik talebi
+- Manuel tedarikçi siparişi
+- Geçmiş satışlara göre talep tahmini
+- Günlük ciro ve raporlama
+- En çok satan ürünler
+- E-fatura kayıt işlemleri
+- Günlük kasa özeti
+- Tüm süreçleri çalıştırma
+
+
+## 8. Veritabanı
+Sistemde **SQLite** kullanılır.
+
+Saklanan temel bilgiler:
+- Ürünler ve stoklar
+- Müşteri ve personel kayıtları
+- Siparişler ve ödemeler
+- Masa rezervasyonları
+- Faturalar ve giderler
+- Yönetici onayları
+- Kasa kapanışları ve işlem kayıtları
+
+
+## 9. Kullanılan Teknolojiler
+- Python
+- CustomTkinter
+- SQLite
+- Ollama
+- Llama 3.1
+- RAG
+- Agentic AI
+
+
+## 10. Projenin Öne Çıkan Özellikleri
+- Üç farklı kullanıcı rolü
+- Yetkiye göre çalışan yapay zekâ
+- Sipariş ve rezervasyon otomasyonu
+- Stok ve tedarik yönetimi
+- Satış ve talep tahmini
+- Yönetici onay mekanizması
+- Verilerin veritabanında saklanması
+
+## Kısaca
+**AkıllıKafe**, kafenin müşteri hizmetlerinden sipariş yönetimine, stok takibinden finansal raporlamaya kadar birçok sürecini tek uygulamada birleştiren yapay zekâ destekli otomasyon sistemidir.
